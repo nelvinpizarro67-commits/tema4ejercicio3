@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+  <div class="container-fluid">    
+    <div class="row">    
+      <aside class="col-md-3 col-lg-2 d-none d-md-block bg-dark text-white position-fixed h-100 p-3 shadow">      
+        <header>          
+          <h4 class="text-center text-primary mt-3"><i class="bi bi-box-seam"></i> TechStore</h4>          
+          <hr class="text-secondary">        
+        </header>       
+        <nav aria-label="Navegación principal">       
+          <ul class="nav flex-column gap-2">                     
+             <li class="nav-item">             
+              <a href="inventario.html" class="nav-link text-white rounded"><i class="bi bi-table me-2"></i> Inventario</a>
+           </li>
+            <li class="nav-item">           
+              <a href="registro.html" class="nav-link text-white bg-primary rounded shadow-sm"><i class="bi bi-plus-circle me-2"></i> Nuevo Producto</a>                      
+            <li class="nav-item mt-4">             
+              <a href="index.html" class="nav-link text-danger rounded"><i class="bi bi-box-arrow-left me-2"></i> Salir</a>          
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <main class="col-md-9 offset-md-3 col-lg-10 offset-lg-2 p-4">      
+        <header class="mb-4 border-bottom pb-2">        
+          <h1 class="h3 text-dark">Registrar Producto</h1>        
+          <p class="text-muted">Ingresa los datos del nuevo artículo para el inventario.</p>
+        </header>
+        <section aria-labelledby="titulo-form">         
+          <article class="card shadow-sm border-0 col-lg-8">           
+            <div class="card-body p-4">          
+              <form action="inventario.html" method="GET">                
+                <fieldset class="border p-3 rounded-2 mb-4 bg-white">                
+                  <legend class="float-none w-auto px-2 fs-6 fw-bold text-secondary">Datos del ítem</legend>                 
+                  <div class="mb-3">                  
+                    <label for="nombreProd" class="form-label">Nombre del Producto</label>                  
+                    <input type="text" id="nombreProd" class="form-control" required>                  
+                  </div>                  
+                  <div class="mb-3">
+                    <label for="precioProd" class="form-label">Precio (Bs)</label>
+                    <input type="number" id="precioProd" class="form-control" required>                   
+                  </div>
+                </fieldset>
+                <div class="d-flex justify-content-between">
+                  <a href="inventario.html" class="btn btn-outline-secondary">Cancelar</a>
+                  <button type="submit" class="btn btn-success"><i class="bi bi-save"></i> Guardar y Volver</button>                 
+                </div>
+              </form>
+            </div>
+          </article>
+        </section>
+     </main>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
